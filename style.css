@@ -1,0 +1,166 @@
+* {
+   box-sizing: border-box;
+}
+
+body {
+   margin: 0;
+   font-family: "Segoe UI", Arial, sans-serif;
+   background: #f5f1ea;
+   color: #2c2620;
+}
+
+.page {
+   max-width: 640px;
+   margin: 0 auto;
+   padding: 2rem 1.25rem 3rem;
+}
+
+header {
+   text-align: center;
+   margin-bottom: 1.5rem;
+}
+
+header h1 {
+   margin-bottom: 0.25rem;
+   color: #6b3f2a;
+}
+
+.subtitle {
+   margin: 0;
+   color: #6b6258;
+}
+
+.insight-card {
+   background: #ffffff;
+   border: 1px solid #e4dccf;
+   border-radius: 10px;
+   padding: 1rem 1.25rem;
+   margin-bottom: 1.25rem;
+   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.insight-card h3 {
+   margin-top: 0;
+   margin-bottom: 0.4rem;
+   color: #6b3f2a;
+}
+
+.insight-note {
+   color: #55503f;
+   font-size: 0.95rem;
+}
+
+.pricing-grid {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   gap: 0.75rem 1.5rem;
+}
+
+.full-width-note {
+   grid-column: 1 / -1;
+   margin-top: 0.25rem;
+}
+
+.price-figure {
+   font-size: 1.5rem;
+   font-weight: bold;
+   color: #a3542f;
+   margin: 0;
+}
+
+.receipt-card {
+   background: #fffaf3;
+   border: 1px dashed #c9a679;
+   border-radius: 10px;
+   padding: 1.25rem;
+   margin-bottom: 1.25rem;
+   line-height: 1.8;
+   font-size: 1.05rem;
+}
+
+.order-form {
+   background: #ffffff;
+   border: 1px solid #e4dccf;
+   border-radius: 10px;
+   padding: 1.25rem;
+   display: flex;
+   flex-direction: column;
+   gap: 0.9rem;
+}
+
+.order-form label {
+   font-weight: 600;
+   margin-bottom: 0.25rem;
+   display: block;
+}
+
+.order-form select {
+   width: 100%;
+   padding: 0.5rem;
+   border-radius: 6px;
+   border: 1px solid #c9bfae;
+   font-size: 1rem;
+}
+
+.drink-size {
+   border: 1px solid #e4dccf;
+   border-radius: 6px;
+   padding: 0.75rem 1rem;
+}
+
+.drink-size legend {
+   font-weight: 600;
+   padding: 0 0.4rem;
+}
+
+.drink-size label {
+   font-weight: normal;
+   display: inline-flex;
+   align-items: center;
+   gap: 0.35rem;
+   margin-right: 1.25rem;
+}
+
+.form-actions {
+   display: flex;
+   gap: 0.75rem;
+   flex-wrap: wrap;
+   margin-top: 0.5rem;
+}
+
+button[type="submit"] {
+   background: #a3542f;
+   color: #fff;
+   border: none;
+   padding: 0.65rem 1.25rem;
+   border-radius: 6px;
+   font-size: 1rem;
+   cursor: pointer;
+}
+
+button[type="submit"]:hover {
+   background: #8a4526;
+}
+
+.link-button {
+   display: inline-block;
+   padding: 0.65rem 1.25rem;
+   border-radius: 6px;
+   border: 1px solid #a3542f;
+   color: #a3542f;
+   text-decoration: none;
+   font-size: 1rem;
+}
+
+.link-button:hover {
+   background: #f3e6da;
+}
+
+.link-button.primary {
+   background: #a3542f;
+   color: #fff;
+}
+
+.link-button.primary:hover {
+   background: #8a4526;
+}
